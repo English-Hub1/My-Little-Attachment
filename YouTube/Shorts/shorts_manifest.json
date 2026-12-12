@@ -1,0 +1,72 @@
+[
+  {
+    "num": 1,
+    "title": "The Fogged Window in Lyon",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 1.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 94
+  },
+  {
+    "num": 2,
+    "title": "Seen by Someone Across the Mountains",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 2.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 104
+  },
+  {
+    "num": 3,
+    "title": "Everything She Owned That Mattered",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 3.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 99
+  },
+  {
+    "num": 4,
+    "title": "A Croissant and a White Flag",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 4.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 102
+  },
+  {
+    "num": 5,
+    "title": "Just Go In and Say the Thing",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 5.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 93
+  },
+  {
+    "num": 6,
+    "title": "A Weekend Detour Through Lucca",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 6.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 104
+  },
+  {
+    "num": 7,
+    "title": "Lucca Smelled Faintly of Butter",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 7.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 93
+  },
+  {
+    "num": 8,
+    "title": "Against the Cold Brick Wall",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 8.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 100
+  },
+  {
+    "num": 9,
+    "title": "Fourteen Steps on a Single Sheet",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 9.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 95
+  },
+  {
+    "num": 10,
+    "title": "Three Steps Across the Pavement",
+    "script": "YouTube/Shorts/parts/My Little Attachment Short 10.txt",
+    "cover": "YouTube/Shorts/My Little Attachment Shorts Background.jpg",
+    "words": 97
+  }
+]

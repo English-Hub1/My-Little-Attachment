@@ -1,0 +1,8 @@
+{
+  "name": "My Little Attachment \u2014 Season 1",
+  "description": "Season 1 (4 parts, 13 episodes) of My Little Attachment by Walusimbi Leon (53,100+ words), featuring an archival editorial reader, audiobook pipeline, and full manuscript export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
